@@ -1,27 +1,33 @@
-const menu=document.querySelector('.hamburger');
-const nav=document.getElementById('nav');
-menu.addEventListener('click',()=>nav.classList.toggle('open'));
-document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const toggle=document.querySelector(".menu-toggle");
+const nav=document.querySelector("#navMenu");
+toggle.addEventListener("click",()=>{
+  const open=nav.classList.toggle("open");
+  toggle.setAttribute("aria-expanded",open?"true":"false");
+});
 
-const form=document.getElementById('quoteForm');
-const msg=document.getElementById('formMessage');
+document.querySelectorAll("#navMenu a").forEach(link=>{
+  link.addEventListener("click",()=>nav.classList.remove("open"));
+});
 
-form.addEventListener('submit',async(e)=>{
+const form=document.querySelector("#quoteForm");
+const message=document.querySelector("#formMessage");
+
+form.addEventListener("submit",async(e)=>{
   e.preventDefault();
-  msg.style.color='#ed5b17';
-  msg.textContent='Sending your inquiry...';
+  message.style.color="#f36a18";
+  message.textContent="Sending your inquiry...";
   try{
-    const res=await fetch('https://formsubmit.co/ajax/pmtinternatioalfreightforward@gmail.com',{
-      method:'POST',
-      headers:{'Accept':'application/json'},
+    const response=await fetch("https://formsubmit.co/ajax/pmtinternatioalfreightforward@gmail.com",{
+      method:"POST",
+      headers:{Accept:"application/json"},
       body:new FormData(form)
     });
-    if(!res.ok) throw new Error('Submission failed');
+    if(!response.ok) throw new Error("Unable to submit");
     form.reset();
-    msg.style.color='#16805a';
-    msg.textContent='Thank you! Your inquiry was sent to PMT International Freight Forwarding Services.';
-  }catch(err){
-    msg.style.color='#c84d17';
-    msg.innerHTML='The online form could not send right now. Please email <a href="mailto:pmtinternatioalfreightforward@gmail.com">pmtinternatioalfreightforward@gmail.com</a> or call 0915 064 7140.';
+    message.style.color="#16805a";
+    message.textContent="Thank you! Your quote request has been sent to PMT.";
+  }catch(error){
+    message.style.color="#c94f12";
+    message.innerHTML='Unable to send automatically. Please email <a href="mailto:pmtinternatioalfreightforward@gmail.com">pmtinternatioalfreightforward@gmail.com</a> or call 0915 064 7140.';
   }
 });

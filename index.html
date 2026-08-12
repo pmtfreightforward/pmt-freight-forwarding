@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="PMT International Freight Forwarding Services — reliable sea freight, balikbayan box, door-to-door delivery and international freight forwarding.">
 <title>PMT International Freight Forwarding Services</title>
+<meta name="description" content="PMT International Freight Forwarding Services — reliable freight forwarding and shipping solutions from the Philippines.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -12,159 +12,283 @@
 </head>
 <body>
 
+<!-- TOP CONTACT BAR -->
 <div class="topbar">
-  <div class="top-item">☎ <a href="tel:+639150647140">0915 064 7140</a></div>
-  <div class="top-item">✉ <a href="mailto:pmtinternatioalfreightforward@gmail.com">pmtinternatioalfreightforward@gmail.com</a></div>
-  <div class="top-item">⌖ Unit 211, Pelbel Building, Brgy. Oranbo, Pasig City</div>
+  <div class="topbar-inner">
+    <a href="tel:+639150647140">☎ 0915 064 7140</a>
+    <a href="mailto:pmtinternatioalfreightforward@gmail.com">✉ pmtinternatioalfreightforward@gmail.com</a>
+    <span>⌖ Unit 211, Pelbel Building, Brgy. Oranbo, Pasig City</span>
+  </div>
 </div>
 
-<header class="header">
-  <a class="logo-wrap" href="#home">
-    <img src="logo.png" alt="PMT logo">
-    <div class="logo-word">PMT <span>INTERNATIONAL<br>FREIGHT FORWARDING</span></div>
-  </a>
-  <button class="hamburger" aria-label="Open menu">☰</button>
-  <nav id="nav">
-    <a class="active" href="#home">HOME</a>
-    <a href="#about">ABOUT US</a>
-    <a href="#services">SERVICES</a>
-    <a href="#balikbayan">BALIKBAYAN BOX</a>
-    <a href="#quote">REQUEST A QUOTE</a>
-    <a href="#contact">CONTACT US</a>
-  </nav>
+<!-- NAVIGATION -->
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="#home" aria-label="PMT Home">
+      <img src="logo.png" alt="PMT International Freight Forwarding Services logo">
+      <div class="brand-text">
+        <strong>PMT</strong>
+        <span>INTERNATIONAL FREIGHT<br>FORWARDING SERVICES</span>
+      </div>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav class="nav-menu" id="navMenu">
+      <a class="active" href="#home">HOME</a>
+      <a href="#about">ABOUT US</a>
+      <a href="#services">SERVICES</a>
+      <a href="#balikbayan">BALIKBAYAN BOX</a>
+      <a href="#quote">REQUEST A QUOTE</a>
+      <a href="#contact">CONTACT US</a>
+    </nav>
+  </div>
 </header>
 
 <main>
-<section id="home" class="hero">
-  <div class="hero-content">
-    <div class="kicker">YOUR CARGO. OUR COMMITMENT.</div>
-    <h1>YOUR TRUSTED<br><span>FREIGHT FORWARDING</span><br>PARTNER</h1>
-    <p>Safe, reliable and cost-effective shipping solutions from the Philippines to destinations worldwide.</p>
-    <a class="orange-btn" href="#quote">REQUEST A QUOTE <b>→</b></a>
-  </div>
-</section>
-
-<section class="benefits">
-  <div class="benefit"><div class="benefit-icon">✓</div><div><h3>SAFE &amp; SECURE</h3><p>We help ensure the safety of your cargo from pickup to delivery.</p></div></div>
-  <div class="benefit"><div class="benefit-icon">◎</div><div><h3>WORLDWIDE REACH</h3><p>We coordinate shipping to major international destinations.</p></div></div>
-  <div class="benefit"><div class="benefit-icon">🤝</div><div><h3>RELIABLE SERVICE</h3><p>Responsive assistance and dependable shipment coordination.</p></div></div>
-  <div class="benefit"><div class="benefit-icon">⌁</div><div><h3>COMPETITIVE RATES</h3><p>Quality freight solutions with clear and competitive quotations.</p></div></div>
-</section>
-
-<section id="services" class="section">
-  <div class="section-title">
-    <div class="orange-line"></div>
-    <h2>OUR SERVICES</h2>
-    <p>Freight forwarding solutions tailored to your shipping needs.</p>
-  </div>
-  <div class="service-grid">
-    <article class="service-card">
-      <div class="service-photo ship"></div>
-      <div class="service-copy"><h3>SEA FREIGHT</h3><p>Cost-effective ocean freight solutions for FCL and LCL cargo to international destinations.</p><a href="#quote">Learn More →</a></div>
-    </article>
-    <article class="service-card" id="balikbayan">
-      <div class="service-photo box"></div>
-      <div class="service-copy"><h3>BALIKBAYAN BOX</h3><p>Send your balikbayan boxes and personal belongings safely to loved ones abroad.</p><a href="#quote">Learn More →</a></div>
-    </article>
-    <article class="service-card">
-      <div class="service-photo truck"></div>
-      <div class="service-copy"><h3>DOOR-TO-DOOR DELIVERY</h3><p>Convenient pickup and delivery coordination right to your recipient's doorstep.</p><a href="#quote">Learn More →</a></div>
-    </article>
-    <article class="service-card">
-      <div class="service-photo cargo"></div>
-      <div class="service-copy"><h3>COMMERCIAL CARGO</h3><p>Freight coordination for business shipments, larger cargo and recurring logistics needs.</p><a href="#quote">Learn More →</a></div>
-    </article>
-    <article class="service-card">
-      <div class="service-photo docs"></div>
-      <div class="service-copy"><h3>CARGO ASSISTANCE</h3><p>Guidance on shipment information, documentation and preparation requirements.</p><a href="#quote">Learn More →</a></div>
-    </article>
-    <article class="service-card">
-      <div class="service-photo global"></div>
-      <div class="service-copy"><h3>INTERNATIONAL FORWARDING</h3><p>Shipping coordination for cargo moving across international routes.</p><a href="#quote">Learn More →</a></div>
-    </article>
-  </div>
-</section>
-
-<section id="about" class="about">
-  <div class="about-image">
-    <div class="about-logo"><img src="logo.png" alt="PMT logo"></div>
-    <div class="about-tag">MOVING YOUR CARGO.<br>CONNECTING YOUR WORLD.</div>
-  </div>
-  <div class="about-copy">
-    <div class="kicker orange">ABOUT PMT</div>
-    <h2>MORE THAN SHIPPING.<br><span>IT'S PEACE OF MIND.</span></h2>
-    <p>PMT International Freight Forwarding Services is committed to helping customers move their cargo with dependable coordination and responsive service.</p>
-    <p>Whether you're sending a balikbayan box, personal shipment or commercial cargo, our team is here to help make the process simpler from origin to destination.</p>
-    <a class="outline-btn" href="#contact">CONTACT OUR TEAM →</a>
-  </div>
-</section>
-
-<section id="quote" class="quote-section">
-  <div class="quote-copy">
-    <div class="kicker orange">GET STARTED TODAY</div>
-    <h2>REQUEST A<br><span>SHIPPING QUOTE.</span></h2>
-    <p>Tell us about your shipment and our team will review your inquiry and contact you regarding your quotation.</p>
-    <div class="quote-contact">
-      <p><b>☎</b> 0915 064 7140</p>
-      <p><b>✉</b> pmtinternatioalfreightforward@gmail.com</p>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">YOUR CARGO. OUR COMMITMENT.</p>
+      <h1>YOUR TRUSTED<br><span>FREIGHT FORWARDING</span><br>PARTNER</h1>
+      <p class="hero-description">
+        Safe, reliable and cost-effective shipping solutions from the Philippines to destinations worldwide.
+      </p>
+      <a class="btn btn-orange" href="#quote">REQUEST A QUOTE <span>→</span></a>
     </div>
-  </div>
+  </section>
 
-  <form id="quoteForm" action="https://formsubmit.co/pmtinternatioalfreightforward@gmail.com" method="POST">
-    <input type="hidden" name="_subject" value="NEW PMT FREIGHT FORWARDING QUOTE REQUEST">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_captcha" value="false">
-    <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off">
+  <!-- BENEFITS -->
+  <section class="benefits-wrap">
+    <div class="benefits">
+      <div class="benefit">
+        <div class="benefit-icon">✓</div>
+        <div><h3>SAFE &amp; SECURE</h3><p>We help keep your cargo protected from pickup to delivery.</p></div>
+      </div>
+      <div class="benefit">
+        <div class="benefit-icon">◎</div>
+        <div><h3>WORLDWIDE REACH</h3><p>International shipping coordination for your cargo needs.</p></div>
+      </div>
+      <div class="benefit">
+        <div class="benefit-icon">◆</div>
+        <div><h3>RELIABLE SERVICE</h3><p>Responsive assistance throughout your shipment process.</p></div>
+      </div>
+      <div class="benefit">
+        <div class="benefit-icon">₱</div>
+        <div><h3>COMPETITIVE RATES</h3><p>Practical freight solutions with clear quotations.</p></div>
+      </div>
+    </div>
+  </section>
 
-    <div class="form-row">
-      <label>FULL NAME<input type="text" name="Full Name" required></label>
-      <label>CONTACT NUMBER<input type="tel" name="Contact Number" required></label>
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="section-heading">
+      <div class="heading-line"></div>
+      <p class="eyebrow orange">WHAT WE OFFER</p>
+      <h2>OUR SERVICES</h2>
+      <p>Freight forwarding solutions tailored to your shipping needs.</p>
     </div>
-    <div class="form-row">
-      <label>EMAIL ADDRESS<input type="email" name="Email Address" required></label>
-      <label>SERVICE
-        <select name="Service">
-          <option>Sea Freight</option>
-          <option>Balikbayan Box</option>
-          <option>Door-to-Door Delivery</option>
-          <option>Commercial Cargo</option>
-          <option>Cargo Assistance</option>
-          <option>International Freight Forwarding</option>
-        </select>
-      </label>
-    </div>
-    <div class="form-row">
-      <label>ORIGIN<input type="text" name="Origin" placeholder="e.g. Manila, Philippines" required></label>
-      <label>DESTINATION<input type="text" name="Destination" placeholder="Country / City" required></label>
-    </div>
-    <label>CARGO DETAILS<textarea name="Cargo Details" rows="5" placeholder="Type of cargo, quantity/weight, preferred schedule, special requirements..."></textarea></label>
-    <button class="orange-btn submit" type="submit">SEND QUOTE REQUEST <b>→</b></button>
-    <div id="formMessage" class="form-message"></div>
-  </form>
-</section>
 
-<section id="contact" class="contact">
-  <div class="section-title">
-    <div class="orange-line"></div>
-    <h2>CONTACT US</h2>
-    <p>Have questions? Our team is ready to assist with your shipment.</p>
-  </div>
-  <div class="contact-grid">
-    <a href="tel:+639150647140" class="contact-card"><span>☎</span><div><small>CALL US</small><strong>0915 064 7140</strong></div></a>
-    <a href="mailto:pmtinternatioalfreightforward@gmail.com" class="contact-card"><span>✉</span><div><small>EMAIL US</small><strong>pmtinternatioalfreightforward@gmail.com</strong></div></a>
-    <div class="contact-card"><span>⌖</span><div><small>OFFICE ADDRESS</small><strong>Unit 211, Pelbel Building</strong><p>Brgy. Oranbo, Pasig City</p></div></div>
-  </div>
-</section>
+    <div class="service-grid">
+      <article class="service-card">
+        <div class="service-image sea"></div>
+        <div class="service-body">
+          <span class="service-number">01</span>
+          <h3>SEA FREIGHT</h3>
+          <p>Cost-effective ocean freight solutions for FCL and LCL cargo to international destinations.</p>
+          <a href="#quote">REQUEST A QUOTE →</a>
+        </div>
+      </article>
+
+      <article class="service-card" id="balikbayan">
+        <div class="service-image balik"></div>
+        <div class="service-body">
+          <span class="service-number">02</span>
+          <h3>BALIKBAYAN BOX</h3>
+          <p>Send balikbayan boxes and personal belongings safely to loved ones abroad.</p>
+          <a href="#quote">REQUEST A QUOTE →</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-image door"></div>
+        <div class="service-body">
+          <span class="service-number">03</span>
+          <h3>DOOR-TO-DOOR DELIVERY</h3>
+          <p>Convenient pickup and delivery coordination right to your recipient's doorstep.</p>
+          <a href="#quote">REQUEST A QUOTE →</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-image commercial"></div>
+        <div class="service-body">
+          <span class="service-number">04</span>
+          <h3>COMMERCIAL CARGO</h3>
+          <p>Freight coordination for business shipments, larger cargo and recurring logistics needs.</p>
+          <a href="#quote">REQUEST A QUOTE →</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-image assistance"></div>
+        <div class="service-body">
+          <span class="service-number">05</span>
+          <h3>CARGO ASSISTANCE</h3>
+          <p>Guidance on shipment information, documentation and preparation requirements.</p>
+          <a href="#quote">REQUEST A QUOTE →</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-image international"></div>
+        <div class="service-body">
+          <span class="service-number">06</span>
+          <h3>INTERNATIONAL FORWARDING</h3>
+          <p>Shipping coordination for cargo moving across international routes.</p>
+          <a href="#quote">REQUEST A QUOTE →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-visual">
+      <div class="about-pattern"></div>
+      <div class="about-logo-box"><img src="logo.png" alt="PMT logo"></div>
+      <div class="about-caption">MOVING YOUR CARGO.<br>CONNECTING YOUR WORLD.</div>
+    </div>
+    <div class="about-content">
+      <p class="eyebrow orange">ABOUT PMT</p>
+      <h2>MORE THAN SHIPPING.<br><span>IT'S PEACE OF MIND.</span></h2>
+      <p>PMT International Freight Forwarding Services is committed to helping customers move their cargo with dependable coordination and responsive service.</p>
+      <p>Whether you're sending a balikbayan box, personal shipment or commercial cargo, our team is here to help make the process simpler from origin to destination.</p>
+      <a class="btn btn-outline" href="#contact">CONTACT OUR TEAM →</a>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote" id="quote">
+    <div class="quote-intro">
+      <p class="eyebrow orange">GET STARTED TODAY</p>
+      <h2>REQUEST A<br><span>SHIPPING QUOTE.</span></h2>
+      <p>Tell us about your shipment and our team will review your inquiry and contact you regarding your quotation.</p>
+
+      <div class="quick-contact">
+        <a href="tel:+639150647140"><b>☎</b> 0915 064 7140</a>
+        <a href="mailto:pmtinternatioalfreightforward@gmail.com"><b>✉</b> pmtinternatioalfreightforward@gmail.com</a>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <div class="form-header">
+        <span>PMT INTERNATIONAL FREIGHT FORWARDING</span>
+        <strong>QUOTE REQUEST</strong>
+      </div>
+
+      <form id="quoteForm" action="https://formsubmit.co/pmtinternatioalfreightforward@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="NEW PMT FREIGHT FORWARDING QUOTE REQUEST">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://pmtfreightforward.github.io/pmt-freight-forwarding/#quote">
+        <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off">
+
+        <div class="form-grid">
+          <label>FULL NAME
+            <input type="text" name="Full Name" placeholder="Your full name" required>
+          </label>
+          <label>CONTACT NUMBER
+            <input type="tel" name="Contact Number" placeholder="09XX XXX XXXX" required>
+          </label>
+          <label>EMAIL ADDRESS
+            <input type="email" name="Email Address" placeholder="you@email.com" required>
+          </label>
+          <label>SERVICE
+            <select name="Service" required>
+              <option value="">Select a service</option>
+              <option>Sea Freight</option>
+              <option>Balikbayan Box</option>
+              <option>Door-to-Door Delivery</option>
+              <option>Commercial Cargo</option>
+              <option>Cargo Assistance</option>
+              <option>International Forwarding</option>
+            </select>
+          </label>
+          <label>ORIGIN
+            <input type="text" name="Origin" placeholder="City / Country" required>
+          </label>
+          <label>DESTINATION
+            <input type="text" name="Destination" placeholder="City / Country" required>
+          </label>
+          <label class="full">CARGO DETAILS
+            <textarea name="Cargo Details" rows="5" placeholder="Type of cargo, quantity/weight, preferred schedule, special requirements..."></textarea>
+          </label>
+        </div>
+
+        <button class="btn btn-orange submit" type="submit">SEND QUOTE REQUEST <span>→</span></button>
+        <p id="formMessage" class="form-message"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="section-heading">
+      <div class="heading-line"></div>
+      <p class="eyebrow orange">WE'RE HERE TO HELP</p>
+      <h2>CONTACT US</h2>
+      <p>Have questions? Our team is ready to assist with your shipment.</p>
+    </div>
+
+    <div class="contact-grid">
+      <a class="contact-card" href="tel:+639150647140">
+        <span>☎</span>
+        <div><small>CALL US</small><strong>0915 064 7140</strong></div>
+      </a>
+      <a class="contact-card" href="mailto:pmtinternatioalfreightforward@gmail.com">
+        <span>✉</span>
+        <div><small>EMAIL US</small><strong>pmtinternatioalfreightforward@gmail.com</strong></div>
+      </a>
+      <div class="contact-card">
+        <span>⌖</span>
+        <div><small>OFFICE ADDRESS</small><strong>Unit 211, Pelbel Building</strong><p>Brgy. Oranbo, Pasig City</p></div>
+      </div>
+    </div>
+  </section>
 </main>
 
+<!-- FOOTER -->
 <footer>
   <div class="footer-inner">
-    <div class="footer-brand"><img src="logo.png" alt="PMT logo"><div><strong>PMT</strong><span>INTERNATIONAL FREIGHT FORWARDING</span></div><p>Reliable cargo solutions from the Philippines to the world.</p></div>
-    <div><h4>QUICK LINKS</h4><a href="#home">Home</a><a href="#services">Services</a><a href="#quote">Request a Quote</a><a href="#contact">Contact Us</a></div>
-    <div><h4>CONTACT</h4><a href="tel:+639150647140">0915 064 7140</a><a href="mailto:pmtinternatioalfreightforward@gmail.com">pmtinternatioalfreightforward@gmail.com</a><p>Unit 211, Pelbel Building, Brgy. Oranbo, Pasig City</p></div>
+    <div class="footer-brand">
+      <div class="footer-brand-top">
+        <img src="logo.png" alt="PMT logo">
+        <div><strong>PMT</strong><span>INTERNATIONAL FREIGHT FORWARDING SERVICES</span></div>
+      </div>
+      <p>Reliable cargo solutions from the Philippines to the world.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>QUICK LINKS</h4>
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#services">Services</a>
+      <a href="#quote">Request a Quote</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+
+    <div class="footer-contact">
+      <h4>CONTACT</h4>
+      <a href="tel:+639150647140">0915 064 7140</a>
+      <a href="mailto:pmtinternatioalfreightforward@gmail.com">pmtinternatioalfreightforward@gmail.com</a>
+      <p>Unit 211, Pelbel Building,<br>Brgy. Oranbo, Pasig City</p>
+    </div>
   </div>
   <div class="copyright">© 2026 PMT International Freight Forwarding Services. All rights reserved.</div>
 </footer>
+
 <script src="script.js"></script>
 </body>
 </html>
